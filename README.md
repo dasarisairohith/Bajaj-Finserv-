@@ -92,8 +92,3 @@ This ensures duplicate API data does not inflate totals.
 - Total score computation: Yes
 - Submit once: Yes (default run)
 
-## Repository Link Format (for form)
-
-Use this format while submitting:
-
-`https://github.com/your-username/your-repo.git`
